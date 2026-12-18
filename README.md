@@ -1,6 +1,6 @@
 ### Hi, I'm Alua 👋
 
-Computer Science & Economics student at **Minerva University** (San Francisco, class of 2028) and founder of **LabXplore**, an AI-driven edtech company in Kazakhstan. I build full-stack products and I'm looking for **Software Engineering internships for Summer 2027**.
+Computer Science & Economics student at **Minerva University** (San Francisco, class of 2028) and founder of **LabXplore**, an AI-driven edtech company in Kazakhstan. I build full-stack products and I'm looking for **GTM, Product Management internships for Summer 2027**.
 
 🌐 **Portfolio:** [aluashas.github.io](https://aluashas.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/alua-turumbayeva-8ba582269) · ✉️ aluaturumbayeva@gmail.com
 
