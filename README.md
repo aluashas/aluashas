@@ -9,9 +9,9 @@ Computer Science & Economics student at **Minerva University** (San Francisco, c
 #### What I've been working on
 
 - 🧬 **Software Engineering Intern @ Anteros Bio** (Summer 2026): built and shipped an end-to-end wellness feature with a React front end, a Python back end and a SQL database, so each user sees a personalized view of their own data.
-- 🎓 **Founder & CEO @ LabXplore** (2023 – present): led a 12-person team. Partnered with UNESCO Kazakhstan and ERG, and ran bootcamps and an AI Forum for 150+ students.
+- 🎓 **Founder & CEO @ LabXplore** (2023 – present): led a 12-person team and reached 450+ students. Partnered with UNESCO Kazakhstan and ERG, ran bootcamps and an AI Forum, and launched LabXLaunch, an entrepreneurship competition with 85+ teams registered.
 - 🤖 **Admissions Team Intern @ Minerva University:** advising on applying AI, LLMs and ML tools to applicant evaluation.
-
+- 🎥 **Content creator:** short-form videos for Pingo AI (AI language learning) and Flo (cycle tracking). See my [portfolio](https://aluashas.github.io/#content) and [TikTok](https://www.tiktok.com/@aluadeluce).
 #### Featured projects
 
 | Project | What it is | Stack |
